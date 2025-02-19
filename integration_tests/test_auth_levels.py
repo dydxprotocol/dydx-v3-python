@@ -66,7 +66,7 @@ class TestAuthLevels():
         # Expect signature validation to pass, although the collateralization
         # check will fail.
         expected_error = (
-            'Withdrawal would put account under collateralization minumum'
+            'Withdrawal would put account under collateralization minimum'
         )
         expiration_epoch_seconds = time.time() + SEVEN_DAYS_S + 60
         try:
@@ -130,7 +130,7 @@ class TestAuthLevels():
         # Expect signature validation to pass, although the collateralization
         # check will fail.
         expected_error = (
-            'Withdrawal would put account under collateralization minumum'
+            'Withdrawal would put account under collateralization minimum'
         )
         try:
             client.private.create_withdrawal(

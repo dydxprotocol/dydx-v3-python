@@ -65,7 +65,7 @@ class TestIntegration():
         # Expect signature validation to pass, although the collateralization
         # check will fail.
         expected_error = (
-            'Withdrawal would put account under collateralization minumum'
+            'Withdrawal would put account under collateralization minimum'
         )
         expiration_epoch_seconds = time.time() + SEVEN_DAYS_S + 60
         try:
@@ -189,7 +189,7 @@ class TestIntegration():
         # Create a second account under the same user.
         #
         # NOTE: Support for multiple accounts under the same user is limited.
-        # The frontend does not currently support mutiple accounts per user.
+        # The frontend does not currently support multiple accounts per user.
         stark_private_key_2 = generate_private_key_hex_unsafe()
         stark_public_key_2, stark_public_key_y_coordinate_2 = (
             private_key_to_public_key_pair_hex(stark_private_key_2)
